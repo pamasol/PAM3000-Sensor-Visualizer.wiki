@@ -2,7 +2,7 @@ As soon as the Arduino IDE has been downloaded and installed from [arduino.cc](h
 
 ![arduino_studio_preferences](https://user-images.githubusercontent.com/7021907/79749557-b2754780-830f-11ea-9666-73fdd150568c.png)
 
-Click **Tools** and check if Board and Port correspond with your hardware. See following screenshot as reference:
+Click **Tools** and check if *Board* and *Port* correspond with your hardware. See following screenshot as reference:
 
 ![arduino_studio_check_board_and_port](https://user-images.githubusercontent.com/7021907/79749556-b1dcb100-830f-11ea-8380-d989ed80d5f1.png)
 
